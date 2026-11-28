@@ -2,13 +2,17 @@
 
 An end-to-end Machine Learning project that analyzes employee data, performs classification and clustering, and provides an interactive HR analytics dashboard.
 
-🔗 **GitHub Repository:** https://github.com/saqlinn/employee-attrition-hr-analytics
+ **GitHub Repository:** https://github.com/saqlinn/employee-attrition-hr-analytics
 
-## 🎯 Project Overview
+##  Project Overview
 
 The project uses machine learning to classify employee records, explore workforce patterns, and group similar records for analytical purposes.
 
-### ✨ Key Features
+## Interface of the Project
+![alt text](<Screenshot 2026-11-28 213659.png>)
+![alt text](image.png)
+
+###  Key Features
 - Exploratory Data Analysis (EDA) and data visualization.
 - Random Forest classification.
 - K-Means employee segmentation.
@@ -16,15 +20,15 @@ The project uses machine learning to classify employee records, explore workforc
 - Interactive Streamlit dashboard.
 - API testing using Pytest.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Python | Pandas | NumPy | Scikit-learn | Random Forest | K-Means | FastAPI | Streamlit | Plotly | Joblib | Pytest**
 
-## 📊 Dataset
+##  Dataset
 
 The dataset contains **1,000 employee records and 8 columns**, including work experience, organizations worked at, feedback, promotion-related information, and an `Attrition` target variable.
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 Employee-Attrition-Project/
@@ -39,7 +43,7 @@ Employee-Attrition-Project/
 └── README.md
 ```
 
-## 🚀 Installation & Usage
+##  Installation & Usage
 
 **1. Clone the repository**
 ```bash
