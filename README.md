@@ -9,8 +9,9 @@ An end-to-end Machine Learning project that analyzes employee data, performs cla
 The project uses machine learning to classify employee records, explore workforce patterns, and group similar records for analytical purposes.
 
 ## Interface of the Project
-![alt text](<Screenshot 2026-11-28 213659.png>)
-![alt text](image.png)
+![Project interface](image.png)
+
+![Project interface screenshot](<Screenshot 2026-11-28 213659.png>)
 
 ###  Key Features
 - Exploratory Data Analysis (EDA) and data visualization.
